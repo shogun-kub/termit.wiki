@@ -1,0 +1,1 @@
+This wiki is a map, not a copy: the pages live in the [repository](https://github.com/shogun-kub/termit/tree/main/docs) and are edited there by pull request, so they cannot drift from this page. Found something wrong here? Fix it in the repo — or [open an issue](https://github.com/shogun-kub/termit/issues).
